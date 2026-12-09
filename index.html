@@ -660,6 +660,66 @@
       font-size: 0.9rem;
     }
 
+    /* ======================== PARTNER FINANCIAL TOOLS CROSS-LINK ======================== */
+    .partner-tools-section {
+      background: var(--bg-page);
+      border-top: 1px solid var(--border);
+      padding: 46px 0;
+    }
+
+    .partner-tools-head {
+      margin-bottom: 22px;
+    }
+
+    .partner-tools-head h2 {
+      margin: 0 0 8px;
+      font-size: 1.32rem;
+      color: var(--text-main);
+    }
+
+    .partner-tools-head p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .partner-tools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .partner-tool-link {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      text-decoration: none;
+      color: var(--text-main);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .partner-tool-link:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .partner-tool-link strong {
+      font-size: 1rem;
+      color: var(--primary);
+    }
+
+    .partner-tool-link span {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
     /* ======================== FOOTER ======================== */
     .site-footer {
       background: #0f172a;
@@ -938,6 +998,10 @@
       .docs-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
+
+      .partner-tools-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
 
     @media (max-width: 768px) {
@@ -949,7 +1013,8 @@
         padding: 28px 0 24px;
       }
 
-      .docs-grid {
+      .docs-grid,
+      .partner-tools-grid {
         grid-template-columns: 1fr;
       }
 
@@ -1120,6 +1185,42 @@
             <p>Có. File tải về là văn bản Word hoàn chỉnh không khóa bảo vệ, bạn tự do thêm dòng, chèn bảng hoặc chỉnh sửa điều khoản theo nhu cầu thực tế.</p>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CÔNG CỤ TÀI CHÍNH ĐỐI TÁC ======================== -->
+  <section id="cong-cu-tai-chinh" class="partner-tools-section" aria-labelledby="partnerToolsTitle">
+    <div class="container">
+      <div class="partner-tools-head">
+        <h2 id="partnerToolsTitle">🧮 Công Cụ Tính Lương, Thuế &amp; BHXH Miễn Phí (TinhTienChuan)</h2>
+        <p>Trước khi nộp đơn xin nghỉ việc, đàm phán lương hay ký hợp đồng, hãy tra cứu nhanh quyền lợi tài chính của bạn:</p>
+      </div>
+      <div class="partner-tools-grid">
+        <a class="partner-tool-link" href="https://tinhtienchuan2026.blogspot.com/2026/12/blog-post.html" target="_blank" rel="noopener">
+          <strong>💼 Tính Lương Gross ↔ Net 2026</strong>
+          <span>Quy đổi 2 chiều chuẩn lương cơ sở 2,34 triệu &amp; 4 vùng.</span>
+        </a>
+        <a class="partner-tool-link" href="https://tinhtienchuan2026.blogspot.com/2026/12/tinh-tro-cap-that-nghiep-2026.html" target="_blank" rel="noopener">
+          <strong>📋 Tính Trợ Cấp Thất Nghiệp</strong>
+          <span>Tính nhanh tiền BHTN 60% trước khi nộp đơn xin nghỉ việc.</span>
+        </a>
+        <a class="partner-tool-link" href="https://tinhtienchuan2026.blogspot.com/2026/12/blog-post_07.html" target="_blank" rel="noopener">
+          <strong>🛡️ Tính Tiền BHXH 1 Lần</strong>
+          <span>Ước tính chính xác theo từng giai đoạn đóng trước &amp; sau 2014.</span>
+        </a>
+        <a class="partner-tool-link" href="https://tinhtienchuan2026.blogspot.com/2026/12/tinh-thue-thu-nhap-ca-nhan-2026.html" target="_blank" rel="noopener">
+          <strong>🧾 Tính Thuế TNCN 7 Bậc</strong>
+          <span>Kiểm tra thuế lũy tiến &amp; khấu trừ 10% hợp đồng thử việc.</span>
+        </a>
+        <a class="partner-tool-link" href="https://tinhtienchuan2026.blogspot.com/2026/12/blog-post_380.html" target="_blank" rel="noopener">
+          <strong>📈 Tính Lãi Suất Kép &amp; Tiết Kiệm</strong>
+          <span>Mô phỏng tích lũy dài hạn hàng tháng theo từng năm.</span>
+        </a>
+        <a class="partner-tool-link" href="https://tinhtienchuan2026.blogspot.com/2026/12/tinh-lai-vay-mua-nha-tra-gop.html" target="_blank" rel="noopener">
+          <strong>🏠 Tính Lãi Vay Mua Nhà Trả Góp</strong>
+          <span>So sánh dư nợ giảm dần &amp; lịch trả nợ chi tiết.</span>
+        </a>
       </div>
     </div>
   </section>
